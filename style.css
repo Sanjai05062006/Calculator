@@ -1,0 +1,93 @@
+/* CSS - Styling the Calculator */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.calculator {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 320px;
+}
+
+/* Display Screen */
+#display {
+    width: 100%;
+    height: 80px;
+    border: none;
+    outline: none;
+    background-color: #f7f7f7;
+    border-radius: 10px;
+    text-align: right;
+    padding: 20px;
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 20px;
+    box-shadow: inset 2px 2px 5px rgba(0,0,0,0.05);
+}
+
+/* Buttons Grid */
+.keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    height: 60px;
+    border-radius: 12px;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 8px rgba(0,0,0,0.1);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Button Colors */
+.btn-number {
+    background-color: #e0e0e0;
+    color: #333;
+}
+
+.btn-operator {
+    background-color: #ff9f43;
+    color: white;
+}
+
+.btn-clear {
+    background-color: #ff6b6b;
+    color: white;
+}
+
+.btn-equal {
+    background-color: #48dbfb;
+    color: white;
+    grid-column: span 2; /* Makes the equals button wider */
+}
+
+.btn-decimal {
+    background-color: #e0e0e0;
+    color: #333;
+}
